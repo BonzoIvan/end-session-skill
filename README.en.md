@@ -49,7 +49,7 @@ The format is deliberately plain text. Copy the content of [`skills/end-session/
 - **Cursor** — as a rule in `.cursor/rules/`;
 - **any agent with file-based instructions** — paste the text into the system prompt or an instructions file.
 
-Steps 4–6 rely on file-based memory. If the agent has none, the skill falls back on its own: a `SESSION_LESSONS.md` file in the project root plus a reference in the instructions.
+The skill is not tied to any specific harness. Steps 4–6 use the first available memory mechanism: the agent's built-in memory → a `memory/` directory in the project root → a single-file `SESSION_LESSONS.md` fallback. The frontmatter at the top of `SKILL.md` is only needed by Claude Code; it doesn't interfere with the rest of the text.
 
 ## Usage
 
